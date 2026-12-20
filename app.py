@@ -1,7 +1,7 @@
-# 💎 𝗔n𝟬𝗡𝗢t𝗙 Premium Netflix Checker Bot
+# 💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ Premium Netflix Checker Bot
 # Universal Multi-Platform Netflix Account Checker
 # Developed in Kenya 🇰🇪 with 254 Vibes 💎
-# Coded by @unknownnumeralx - The genius behind this premium script 💎
+# Coded by @kaiz3n1 - The genius behind this premium script 💎
 
 import os
 import logging
@@ -329,7 +329,7 @@ class UniversalNetflixCheckerBot:
                        f"⚡ **Performance:** Optimized for {self.platform}\n"
                        f"🔄 **Restarts:** {self.restart_count}\n"
                        f"🕒 **Uptime:** {time.strftime('%Y-%m-%d %H:%M:%S')}\n\n"
-                       f"👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                       f"👨‍💻 **DEV:** @kaiz3n1\n\n"
                        "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
@@ -344,7 +344,7 @@ class UniversalNetflixCheckerBot:
                 f"⚡ **Performance:** Optimized for {self.platform}\n"
                 f"🔄 **Restarts:** {self.restart_count}\n"
                 f"🕒 **Uptime:** {time.strftime('%Y-%m-%d %H:%M:%S')}\n\n"
-                f"👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                f"👨‍💻 **DEV:** @kaiz3n1\n\n"
                 "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
@@ -417,11 +417,11 @@ class UniversalNetflixCheckerBot:
         keyboard = [
             [
                 InlineKeyboardButton("⭐ Repository", url="https://github.com/heis448/netflix-checker-bot"),
-                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/unknownnumeralx")
+                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/kaiz3n1")
             ],
             [
-                InlineKeyboardButton("📢 Channel", url="https://t.me/+NTvpFvT6cA8yODM0"),
-                InlineKeyboardButton("🔔 Updates", url="https://t.me/+VhwPKJBsyisyY2Q0")
+                InlineKeyboardButton("📢 Channel", url="https://t.me/pvtphase"),
+                InlineKeyboardButton("🔔 Updates", url="https://t.me/pvtphase")
             ],
             [
                 InlineKeyboardButton("🚀 Check Status", callback_data="status"),
@@ -433,7 +433,7 @@ class UniversalNetflixCheckerBot:
         try:
             await query.message.reply_animation(
                 animation="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXU4a3oyend6b2trZnlmampmajNkb3l0cGFsNGZoNTl6NmY0cGJnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ORjfgiG9ZtxcQQwZzv/giphy.gif",
-                caption=f"🎬 **💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
+                caption=f"🎬 **💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
                        f"🌍 **Platform:** {self.platform.upper()}\n"
                        f"{driver_status}\n"
                        f"{network_status}\n\n"
@@ -441,14 +441,14 @@ class UniversalNetflixCheckerBot:
                        "`email:password`\n\n"
                        "Each account on a new line.\n\n"
                        "⚡ **Status:** ✅ READY\n"
-                       "👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                       "👨‍💻 **DEV:** @kaiz3n1\n\n"
                        "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
             )
         except:
             await query.message.reply_text(
-                f"🎬 **💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
+                f"🎬 **💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
                 f"🌍 **Platform:** {self.platform.upper()}\n"
                 f"{driver_status}\n"
                 f"{network_status}\n\n"
@@ -456,7 +456,7 @@ class UniversalNetflixCheckerBot:
                 "`email:password`\n\n"
                 "Each account on a new line.\n\n"
                 "⚡ **Status:** ✅ READY\n"
-                "👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                "👨‍💻 **DEV:** @kaiz3n1\n\n"
                 "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
@@ -563,7 +563,7 @@ class UniversalNetflixCheckerBot:
             f"[↯] 𝙒𝙤𝙧𝙠𝙞𝙣𝙜 ↯ {working_count} found\n"
             f"[↯] 𝙁𝙖𝙞𝙡𝙚𝙙 ↯ {failed_count} accounts\n"
             f"[↯] 𝙋𝙡𝙖𝙩𝙛𝙤𝙧𝙢 ↯ {self.platform}\n"
-            f"[↯] 𝘿𝙀𝙑   ↯ @unknownnumeralx \n"
+            f"[↯] 𝘿𝙀𝙑   ↯ @kaiz3n1 \n"
             "━━━━━━━━━━━━━━━━━━━━━━━━"
         )
         
@@ -606,11 +606,11 @@ class UniversalNetflixCheckerBot:
         keyboard = [
             [
                 InlineKeyboardButton("⭐ Repository", url="https://github.com/heis448/netflix-checker-bot"),
-                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/unknownnumeralx")
+                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/kaiz3n1")
             ],
             [
-                InlineKeyboardButton("📢 Channel", url="https://t.me/+NTvpFvT6cA8yODM0"),
-                InlineKeyboardButton("🔔 Updates", url="https://t.me/+VhwPKJBsyisyY2Q0")
+                InlineKeyboardButton("📢 Channel", url="https://t.me/pvtphase"),
+                InlineKeyboardButton("🔔 Updates", url="https://t.me/pvtphase")
             ],
             [
                 InlineKeyboardButton("🚀 Check Status", callback_data="status"),
@@ -622,7 +622,7 @@ class UniversalNetflixCheckerBot:
         try:
             await update.message.reply_animation(
                 animation="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXU4a3oyend6b2trZnlmampmajNkb3l0cGFsNGZoNTl6NmY0cGJnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ORjfgiG9ZtxcQQwZzv/giphy.gif",
-                caption=f"🎬 **💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
+                caption=f"🎬 **💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
                        f"{platform_info}\n"
                        f"{driver_status}\n"
                        f"{network_status}\n\n"
@@ -630,14 +630,14 @@ class UniversalNetflixCheckerBot:
                        "`email:password`\n\n"
                        "Each account on a new line.\n\n"
                        "⚡ **Status:** ✅ READY\n"
-                       "👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                       "👨‍💻 **DEV:** @kaiz3n1\n\n"
                        "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
             )
         except:
             await update.message.reply_text(
-                f"🎬 **💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
+                f"🎬 **💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 💎**\n\n"
                 f"{platform_info}\n"
                 f"{driver_status}\n"
                 f"{network_status}\n\n"
@@ -645,7 +645,7 @@ class UniversalNetflixCheckerBot:
                 "`email:password`\n\n"
                 "Each account on a new line.\n\n"
                 "⚡ **Status:** ✅ READY\n"
-                "👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                "👨‍💻 **DEV:** @kaiz3n1\n\n"
                 "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN,
                 reply_markup=reply_markup
@@ -665,7 +665,7 @@ class UniversalNetflixCheckerBot:
                        f"{network_status}\n"
                        f"🔧 **System:** Operational\n"
                        f"⚡ **Performance:** Optimized for {self.platform}\n"
-                       f"👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                       f"👨‍💻 **DEV:** @kaiz3n1\n\n"
                        "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN
             )
@@ -677,7 +677,7 @@ class UniversalNetflixCheckerBot:
                 f"{network_status}\n"
                 f"🔧 **System:** Operational\n"
                 f"⚡ **Performance:** Optimized for {self.platform}\n"
-                f"👨‍💻 **DEV:** @unknownnumeralx\n\n"
+                f"👨‍💻 **DEV:** @kaiz3n1\n\n"
                 "━━━━━━━━━━━━━━━━━━━━━━━━",
                 parse_mode=ParseMode.MARKDOWN
             )
@@ -830,7 +830,7 @@ class UniversalNetflixCheckerBot:
             return "❌ No working accounts found.", None
         
         result = "━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        result += "🎬 **💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 💎**\n\n"
+        result += "🎬 **💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 💎**\n\n"
         result += "✅ **WORKING ACCOUNTS** ✅\n\n"
         
         for i, (email, password) in enumerate(working_accounts, 1):
@@ -845,11 +845,11 @@ class UniversalNetflixCheckerBot:
         keyboard = [
             [
                 InlineKeyboardButton("⭐ Visit Repository", url="https://github.com/heis448/netflix-checker-bot"),
-                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/unknownnumeralx")
+                InlineKeyboardButton("👨‍💻 Developer", url="https://t.me/kaiz3n1")
             ],
             [
-                InlineKeyboardButton("📢 Join Channel", url="https://t.me/+NTvpFvT6cA8yODM0"),
-                InlineKeyboardButton("🔔 Updates", url="https://t.me/+VhwPKJBsyisyY2Q0")
+                InlineKeyboardButton("📢 Join Channel", url="https://t.me/pvtphase"),
+                InlineKeyboardButton("🔔 Updates", url="https://t.me/pvtphase")
             ]
         ]
         reply_markup = InlineKeyboardMarkup(keyboard)
@@ -1231,7 +1231,7 @@ def get_bot_token():
 def setup_bot_token():
     """Interactive setup for bot token when no token is found"""
     print("\n" + "="*50)
-    print("💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 SETUP")
+    print("💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 SETUP")
     print("="*50)
     print("🔑 BOT TOKEN NOT FOUND IN ANY SOURCE!")
     print("Let's set it up manually...")
@@ -1261,7 +1261,7 @@ def setup_bot_token():
         if choice == "1":
             # Save to config.py
             with open("config.py", "w") as f:
-                f.write(f'# 💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Configuration\n')
+                f.write(f'# 💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Configuration\n')
                 f.write(f'BOT_TOKEN = "{token}"\n')
                 f.write(f'\n# Platform-Specific Settings\n')
                 f.write(f'MAX_ACCOUNTS_RAILWAY = 100\n')
@@ -1319,12 +1319,12 @@ async def main():
         print("• Get token from @BotFather on Telegram")
         print("• Choose one of the above methods to set your token")
         print("• Restart the bot")
-        print("\n🇰🇪 Need help? Contact: @unknownnumeralx")
+        print("\n🇰🇪 Need help? Contact: @kaiz3n1")
         exit(1)
     
     # Start the universal bot WITH INFINITE AUTO-RESTART
-    print("\n🎉 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Starting...")
-    print("💎 Developed by @unknownnumeralx")
+    print("\n🎉 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Starting...")
+    print("💎 Developed by @kaiz3n1")
     print("🇰🇪 Made in Kenya with 254 Vibes!")
     print("🔄 Auto-restart: INFINITE (Always online)")
     print("⚡ Running asynchronously for maximum performance")
