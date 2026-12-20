@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-🔥 <em>An0nOtF Premium Checker</em> 🔥
+🔥 <em>𝖐𝖆𝖎𝖟𝖊𝖓 ༒ Premium Checker</em> 🔥
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
   <a href="https://t.me/heistech" target="_blank">
     <img src="https://img.shields.io/badge/Join-Telegram_Channel-blue?style=for-the-badge&logo=telegram" alt="Telegram Channel">
   </a>
-  <a href="https://t.me/unknownnumeralx" target="_blank">
+  <a href="https://t.me/kaiz3n1" target="_blank">
     <img src="https://img.shields.io/badge/Contact-Developer-green?style=for-the-badge&logo=telegram" alt="Contact Developer">
   </a>
 </p>
@@ -183,11 +183,11 @@ python app.py
     <img src="https://img.shields.io/badge/📢_Join_Our_Channel-blue?style=for-the-badge&logo=telegram" alt="Telegram Channel" height="40">
   </a>
   <br><br>
-  <a href="https://t.me/unknownnumeralx" target="_blank">
+  <a href="https://t.me/kaiz3n1" target="_blank">
     <img src="https://img.shields.io/badge/👨‍💻_Contact_Developer-green?style=for-the-badge&logo=telegram" alt="Contact Developer" height="40">
   </a>
   <br><br>
-  <a href="https://t.me/https://t.me/+VhwPKJBsyisyY2Q0" target="_blank">
+  <a href="https://t.me/pvtphase" target="_blank">
     <img src="https://img.shields.io/badge/🔔_Get_Updates-orange?style=for-the-badge&logo=telegram" alt="Updates Channel" height="40">
   </a>
 </p>
@@ -224,7 +224,7 @@ This tool is for educational purposes only. Users are responsible for how they u
 
 
 <p align="center">
-  <strong>Made with ❤️ in Kenya 🇰🇪 by @unknownnumeralx</strong>
+  <strong>Made with ❤️ in Kenya 🇰🇪 by @kaiz3n1</strong>
 </p>
 
 <p align="center">
