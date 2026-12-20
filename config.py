@@ -1,16 +1,16 @@
-# 💎 𝗔n𝟬𝗡𝗢t𝗙 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Configuration
+# 💎 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ 𝗣𝗥𝗘𝗠𝗜𝗨𝗠 𝗡𝗘𝗧𝗙𝗟𝗜𝗑 𝗖𝗛𝗘𝗖𝗞𝗘𝗥 𝗕𝗢𝗧 Configuration
 # Repository: https://github.com/heis448/netflix-checker-bot
-# Developer: @unknownnumeralx
+# Developer: @kaiz3n1
 
 import os
 
 # 🔑 BOT TOKEN - Choose ONE method below:
 
 # METHOD 1: Direct hardcode in config.py
-BOT_TOKEN = "8381285267:AAHFZNWVqGi4QDNpyAoh3gtZaMP-CaiU9aE"
+BOT_TOKEN = "9016745885:AAGTgAO_hmHoMKGOkbBk_bpJms8fbrh9EWs"
 
 # METHOD 2: Read from environment variable (comment above line, uncomment below)
-# BOT_TOKEN = os.environ.get('BOT_TOKEN') or "YOUR_BOT_TOKEN_HERE"
+# BOT_TOKEN = os.environ.get('BOT_TOKEN') or "9016745885:AAGTgAO_hmHoMKGOkbBk_bpJms8fbrh9EWs"
 
 # Platform-Specific Settings
 MAX_ACCOUNTS_RAILWAY = 100
