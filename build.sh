@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "🚀 Building 𝗔n𝟬𝗡𝗢t𝗙 Netflix Checker Bot..."
+echo "🚀 Building 𝖐𝖆𝖎𝖟𝖊𝖓 ༒ Netflix Checker Bot..."
 echo "📦 Repository: https://github.com/heis448/netflix-checker-bot"
 
 # Install GeckoDriver for Linux
